@@ -1,0 +1,46 @@
+{
+  "bombo1": [
+    { "nombre": "Paris Saint-Germain", "abreviacion": "PSG", "pais": "Francia" },
+    { "nombre": "Real Madrid", "abreviacion": "RMA", "pais": "España" },
+    { "nombre": "Manchester City", "abreviacion": "MCI", "pais": "Inglaterra" },
+    { "nombre": "Bayern Munich", "abreviacion": "BAY", "pais": "Alemania" },
+    { "nombre": "Liverpool", "abreviacion": "LIV", "pais": "Inglaterra" },
+    { "nombre": "Inter Milan", "abreviacion": "INT", "pais": "Italia" },
+    { "nombre": "Chelsea", "abreviacion": "CHE", "pais": "Inglaterra" },
+    { "nombre": "Borussia Dortmund", "abreviacion": "DOR", "pais": "Alemania" },
+    { "nombre": "Barcelona", "abreviacion": "BAR", "pais": "España" }
+  ],
+  "bombo2": [
+    { "nombre": "Arsenal", "abreviacion": "ARS", "pais": "Inglaterra" },
+    { "nombre": "Bayer Leverkusen", "abreviacion": "BAY L", "pais": "Alemania" },
+    { "nombre": "Atlético Madrid", "abreviacion": "ATM", "pais": "España" },
+    { "nombre": "Benfica", "abreviacion": "BEN", "pais": "Portugal" },
+    { "nombre": "Atalanta", "abreviacion": "ATL", "pais": "Italia" },
+    { "nombre": "Villarreal", "abreviacion": "VIL", "pais": "España" },
+    { "nombre": "Juventus", "abreviacion": "JUV", "pais": "Italia" },
+    { "nombre": "Eintracht Frankfurt", "abreviacion": "EIN", "pais": "Alemania" },
+    { "nombre": "Club Brugge", "abreviacion": "BRU", "pais": "Bélgica" }
+  ],
+  "bombo3": [
+    { "nombre": "Tottenham Hotspur", "abreviacion": "TOT", "pais": "Inglaterra" },
+    { "nombre": "PSV Eindhoven", "abreviacion": "PSV", "pais": "Países Bajos" },
+    { "nombre": "Ajax", "abreviacion": "AJA", "pais": "Países Bajos" },
+    { "nombre": "Napoli", "abreviacion": "NAP", "pais": "Italia" },
+    { "nombre": "Sporting CP", "abreviacion": "SCP", "pais": "Portugal" },
+    { "nombre": "Olympiacos", "abreviacion": "OLY", "pais": "Grecia" },
+    { "nombre": "Slavia Prague", "abreviacion": "SLA", "pais": "República Checa" },
+    { "nombre": "Bodø/Glimt", "abreviacion": "BOD", "pais": "Noruega" },
+    { "nombre": "Marseille", "abreviacion": "MAR", "pais": "Francia" }
+  ],
+  "bombo4": [
+    { "nombre": "Copenhagen", "abreviacion": "CPH", "pais": "Dinamarca" },
+    { "nombre": "Monaco", "abreviacion": "MON", "pais": "Francia" },
+    { "nombre": "Galatasaray", "abreviacion": "GAL", "pais": "Turquía" },
+    { "nombre": "Union Saint-Gilloise", "abreviacion": "UNI", "pais": "Bélgica" },
+    { "nombre": "Qarabağ", "abreviacion": "QAR", "pais": "Azerbaiyán" },
+    { "nombre": "Athletic Bilbao", "abreviacion": "ATH", "pais": "España" },
+    { "nombre": "Newcastle United", "abreviacion": "NEW", "pais": "Inglaterra" },
+    { "nombre": "Pafos", "abreviacion": "PAF", "pais": "Chipre" },
+    { "nombre": "Kairat Almaty", "abreviacion": "KAI", "pais": "Kazajistán" }
+  ]
+}
